@@ -18,7 +18,7 @@ if 'data' not in st.session_state:
 st.markdown('# FIFA23 OFFICAL DATASET')
 st.sidebar.markdown('Desenvolvido por [João Vian]()')
 
-btn = st.button_link('Acesse os dados no Kaggle',
+btn = st.link_button('Acesse os dados no Kaggle',
                      'https://www.kaggle.com/datasets/kevwesophia/fifa23-official-datasetclean-data'
                      )
 
